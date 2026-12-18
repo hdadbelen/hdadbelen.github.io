@@ -12,12 +12,13 @@
 <meta name="theme-color" content="#7fc4e8">
 <link rel="icon" href="img/escudo.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=30">
+<link rel="stylesheet" href="styles.css?v=31">
 </head>
 <body>
 <header>
   <a class="marca" href="#inicio"><img src="img/escudo.jpg" alt="Escudo de la Hermandad"><span>Sagrada Familia<br>de Belén</span></a>
-  <nav>
+  <button class="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="menu">
     <a href="#hermandad">Hermandad</a>
     <a href="#historia">Historia</a>
     <a href="#ermita">Ermita</a>
@@ -132,5 +133,6 @@ document.querySelectorAll("#hermandad .mini").forEach(i=>i.onclick=e=>{e.stopPro
   });
 })();
 </script>
+<script>(function(){var b=document.querySelector('.burger'),h=document.querySelector('header');b.addEventListener('click',function(){var o=h.classList.toggle('abierto');b.setAttribute('aria-expanded',o)});document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('abierto');b.setAttribute('aria-expanded',false)})})})();</script>
 </body>
 </html>
