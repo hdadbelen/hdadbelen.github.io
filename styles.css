@@ -77,3 +77,5 @@ section{scroll-margin-top:70px}
 .hazte-botones .btn:hover{background:#e8f4fc}
 
 .carrusel{touch-action:pan-y;-webkit-tap-highlight-color:transparent}.carrusel .pista img,#lb img{-webkit-user-drag:none;user-select:none}#lb{touch-action:pan-y}@media(max-width:700px){.carrusel .ant,.carrusel .sig{width:2.8rem;height:2.8rem;font-size:1.2rem}.carrusel .puntos button{width:.8rem;height:.8rem}#carrusel-historia,.carrusel.ancho{height:22rem}}
+
+@media(max-width:800px){.hermandad .carrusel{width:100%}.hermandad .carrusel .pista img,.hermandad .carrusel .pista figure img{max-width:none;margin:0;width:100%;height:100%}#carrusel-ermita{aspect-ratio:4/5;max-height:70vh}}
