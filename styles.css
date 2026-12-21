@@ -75,3 +75,5 @@ section{scroll-margin-top:70px}
 
 .hazte-botones .btn{box-sizing:border-box;min-width:210px;height:3rem;padding:0 1.4rem;display:inline-flex;align-items:center;justify-content:center;font-family:inherit;font-size:1rem;font-weight:700;line-height:1;background:#fff;color:var(--marino);border:2px solid var(--oro);text-decoration:none}
 .hazte-botones .btn:hover{background:#e8f4fc}
+
+.carrusel{touch-action:pan-y;-webkit-tap-highlight-color:transparent}.carrusel .pista img,#lb img{-webkit-user-drag:none;user-select:none}#lb{touch-action:pan-y}@media(max-width:700px){.carrusel .ant,.carrusel .sig{width:2.8rem;height:2.8rem;font-size:1.2rem}.carrusel .puntos button{width:.8rem;height:.8rem}#carrusel-historia,.carrusel.ancho{height:22rem}}

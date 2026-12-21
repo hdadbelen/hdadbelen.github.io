@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#7fc4e8">
 <link rel="icon" type="image/png" href="img/escudo.png?v=2">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=36">
+<link rel="stylesheet" href="styles.css?v=37">
 </head>
 <body>
 <header>
@@ -147,6 +147,7 @@ document.querySelectorAll("#hermandad .mini").forEach(i=>i.onclick=e=>{e.stopPro
     c.querySelector(".ant").onclick=function(){ir(i-1,true)};
     c.querySelector(".sig").onclick=function(){ir(i+1,true)};
     im.forEach(function(x){x.onclick=function(){var lb=document.getElementById("lb");lb.firstElementChild.src=x.src;lb.hidden=false}});
+    var sx=null,sy=null,mv=false;c.addEventListener("touchstart",function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY;mv=false;clearInterval(t)},{passive:true});c.addEventListener("touchmove",function(e){if(sx===null)return;var dx=e.touches[0].clientX-sx,dy=e.touches[0].clientY-sy;if(Math.abs(dx)>10&&Math.abs(dx)>Math.abs(dy))mv=true},{passive:true});c.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(mv&&Math.abs(dx)>40)ir(dx<0?i+1:i-1,true);else auto()},{passive:true});
     ir(0);auto();
   });
 })();
